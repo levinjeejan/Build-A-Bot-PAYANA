@@ -1,6 +1,6 @@
 # Build-A-Bot PRAYANA
 
-3D CAD models and engineering drawings created by the Build-A-Bot SB Team PRAYANA.
+SolidWorks parts, assemblies, and engineering drawings for the Build-A-Bot PRAYANA robot.
 
 ## Contents
 
